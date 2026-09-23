@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e5c2edd36b30b89edf057090",
+  "owner": "unhhgtjt",
+  "repo": "page-27b5bb5650865f91403f1aa9",
+  "title": "两元店",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "27b5bb5650865f91403f1aa9",
+      "a": "两元店",
+      "b": "机场官网线路发布页",
+      "entity": "两元店",
+      "brand": "两元店",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5b22265645f9a638e1adfa008d195fb91a03aa446b20a97163bdace298c936ab",
+      "content": {
+        "primary_entity": "两元店",
+        "keyword1": "两元店",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量、3台设备；旗舰版每月300GB流量、5台设备；团队版每月1000GB流量、20台设备。流量按自然月重置，适合不同规模用户。",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备，旗舰版支持5台，团队版支持20台。如需更多设备，可选择团队版或购置多份订阅。",
+          "AI_FAQ_ANSWER_3": "年付更划算：基础版年付150元，旗舰版年付350元，团队版年付850元。相当于按月付费打了约八三折，适合长期使用。",
+          "AI_FAQ_ANSWER_4": "基础版解锁基础流媒体，旗舰版支持全节点原生流媒体解锁，团队版有VIP专属高带宽节点。旗舰版还带IPLC专线游戏加速优化。",
+          "AI_FAQ_ANSWER_5": "选择步骤：先比较套餐流量和设备数，再查看客户端适配要求，最后按客户端文档导入订阅。遇到问题可提交工单。",
+          "AI_FAQ_INTRO": "套餐流量、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数有何区别？",
+          "AI_FAQ_QUESTION_2": "一个订阅可以同时用于几台设备？",
+          "AI_FAQ_QUESTION_3": "按月付和按年付哪个更划算？",
+          "AI_FAQ_QUESTION_4": "套餐是否支持流媒体和游戏加速？",
+          "AI_FAQ_QUESTION_5": "如何选择适合自己的套餐？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，安装后导入订阅配置即可使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐后按客户端文档配置订阅，即可开始使用。",
+          "AI_CLOSING_TITLE": "开始使用两元店",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版和团队版三档套餐，分别对应每月100GB、300GB和1000GB流量，支持3台、5台和20台设备同时在线，满足个人到团队的不同需求。按年付更优惠，基础版150元每年，旗舰版350元每年，团队版850元每年。客户端覆盖常见平台，按设备选择安装后导入订阅即可使用。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量和订阅周期三个角度挑选合适方案。",
+          "AI_FEATURES_TITLE": "套餐选择参考",
+          "AI_FEATURE_TEXT_1": "基础版适合轻度使用，每月100GB流量和3台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版平衡流量与设备数，每月300GB支持5台设备。",
+          "AI_FEATURE_TEXT_3": "团队版面向高流量需求，每月1000GB支持20台设备。",
+          "AI_FEATURE_TITLE_1": "按用量选档",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TITLE_3": "按周期付费",
+          "AI_GUIDE_INTRO": "按步骤挑选套餐并配置订阅。",
+          "AI_GUIDE_TITLE": "使用指引",
+          "AI_HERO_INTRO": "两元店提供多档海外加速套餐，覆盖个人与团队场景。基础版、旗舰版和团队版分别对应不同流量与设备数，按年付可享优惠。选择套餐后，按客户端文档配置订阅即可使用。",
+          "AI_HERO_SUBTITLE": "多档套餐，灵活选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同需求",
+          "AI_HIGHLIGHT_2": "年付更划算，最高省17%",
+          "AI_HIGHLIGHT_3": "多设备同时在线支持",
+          "AI_PLANS_INTRO": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备；团队版每月1000GB、20台设备。年付更优惠。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "比较各套餐的流量和设备数，确定适合的档位。",
+          "AI_STEP_TEXT_2": "根据常用设备系统，查看对应的客户端适配说明。",
+          "AI_STEP_TEXT_3": "按客户端文档导入订阅配置，即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "两元店套餐速览"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "cckkddda.cn",
+    "host": "cckkddda.cn"
+  },
+  "file_hashes": {
+    "index.html": "417f3532c5c5741a0b4635fb0c09dcc27b18311d5bc22ae321a52f89e74db11f",
+    "sitemap.xml": "c66a77eaf0eb36927ab33f3b4efe974b873da695cee05a267e50bf953cc18bb7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "dd77e34e6e4a64fcda11e41a73518534b478de9fb66444a56937d6bac22e56fb",
+    "robots.txt": "7f55c1eda2ad7413e0543bdafa754e1ddcf790a72f9538dee3af384d4dbd50ea",
+    "b89949b4f8e4ae11b481b73152f2f56e.txt": "e874128a1bac4b12a6370f8a9d6bcd80263990cf19bdb597c53a6e9569b36f01"
+  },
+  "revision": "04e5ec7ec123967e195efc3ac2e69e3f9975604dfc86d10a2e3a610866527b14"
+}
